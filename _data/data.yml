@@ -9,7 +9,7 @@ sidebar:
 
   # Profile information
   name: Woosuk Kim
-  tagline: C++ Software Developer
+  tagline: Safety-Critical Embedded Software Engineer
   avatar: profile.png # Place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
 
   # Sidebar links
@@ -32,7 +32,7 @@ sidebar:
   mastodon: # Include full Mastodon link if applicable, leave empty otherwise
   hackerrank: # Provide HackerRank username if applicable, leave empty otherwise
   leetcode: # Provide LeetCode username if applicable, leave empty otherwise
-  pdf: https://github.com/soki1229/online-cv/raw/main/resume.pdf # Add a PDF link for your resume
+  pdf: https://soki1229.github.io/resume/resume.pdf # Add a PDF link for your resume
 
   languages:
     title: Languages
@@ -58,16 +58,20 @@ sidebar:
 career-profile:
   title: Career Profile
   summary: |
-    I am a software developer specializing in high-performance distributed systems and embedded environment optimization.  
-    With expertise in C++11~C++20 standards, I design and implement efficient software solutions that maximize resource utilization under constrained environments.  
-    I collaborate with global teams to deliver innovative solutions and ensure software reliability through test-driven development (TDD) and secure coding practices.
+    Safety-critical embedded software engineer with deep C++ expertise, currently building the real-time control platform for a laparoscopic surgical robot at EndoQuest Robotics on QNX RTOS.
+
+    Proven track record delivering high-performance, safety-critical software across medical robotics, 5G Core telecommunications, and automotive in-vehicle infotainment (IVI), consistently meeting stringent industry standards including IEC 60601 and MISRA C/C++.
+
+    Specialist in real-time motion control (EtherCAT), distributed inter-process communication (RTI Connext DDS), hardware abstraction, safety-monitor and subsystem-lifecycle architecture, and template/policy-based design that isolates hardware dependencies for testability and portability.
+
+    Adept at driving quality through static analysis, Test-Driven Development, and CI/CD automation, and at collaborating within Agile/Scrum teams to deliver robust, measurable results.
 
 education:
   title: Education
   info:
-  - degree: Bachelor of Computer Science
+  - degree: Bachelor of Engineering in Computer Engineering
     university: Gachon University
-    time: March 2015 - August 2021
+    time: Mar 2015 - Aug 2021
     details: |
       Studied comprehensive computer science theories and practices, focusing on software development and system design.
         - Data Structures and Algorithms
@@ -75,112 +79,154 @@ education:
         - Embedded Systems and Distributed System Design
 
 experiences:
-  title: Experiences
+  title: Work Experience
   info:
-  - role: Software Developer (Telecommunications)
-    time: 2023.10.16 - Present
+  - role: Software Engineer | Medical Robotics (Embedded)
+    time: Jan 2026 - Present
+    company: EndoQuest Robotics
+    details: |
+      - Build the real-time embedded control software for the ELS 2.0 laparoscopic surgical robot — a dual-node (surgeon Console / patient-side Cart) system on QNX RTOS with EtherCAT motion control and RTI Connext DDS inter-process communication.
+      - Own the subsystem-lifecycle and protective-stop (safety-monitor) architecture and contribute across the hardware-abstraction, IPC, motion-control, power, sensing, and safety layers of a MISRA C++:2023 / IEC 60601 medical-device C++17 codebase.
+      - Uphold code quality and patient safety through static analysis, automated formatting/CI, change-impact-based test selection, and unit and hardware-in-the-loop testing within an Agile team.
+
+  - role: Software Developer | Telecommunication
+    time: Oct 2023 - Dec 2025
     company: Ericsson
     details: |
-      Responsible for the design, implementation, and maintenance of the 5G Core SMF (Session Management Function).  
-      Leveraged modern C++20 features and template-based design to improve code reusability and scalability.  
-      Collaborated with global customers and peers to provide technical support while ensuring code reliability through TDD practices.
-        - Designed a template-based abstract framework to increase code reusability by 40%.
-        - Ensured code safety by adhering to Secure Coding Guidelines using clang-tidy.
+      - Designed and maintained the 5G Core Session Management Function (SMF) — session management, 4G-5G handover, roaming, and PFCP communication with the User Plane Function — across multiple deployment scenarios (I-SMF, V-SMF, H-SMF, A-SMF).
+      - Built reusable, template-based C++20 frameworks (structured logging, JSON encode/decode, and the Platform Independent Applicable Framework) for Kubernetes-based, cloud-native SBI software.
+      - Drove quality through TDD (Google Test/Mock), static analysis (clang-tidy), and secure coding within global, multicultural Agile teams.
 
-  - role: Software Developer (In-Vehicle Infotainment)
-    time: 2021.01.11 - 2023.10.09
+  - role: Software Developer | Automotive (IVI)
+    time: Jan 2021 - Oct 2023
     company: Mediazen
     details: |
-      Developed voice recognition software for Hyundai Genesis vehicles, optimizing resources in embedded environments.  
-      Implemented hybrid voice recognition systems using HTTP/WebSocket protocols to transmit audio buffers and receive recognition results.
-        - Reduced CPU usage by 30% through memory-efficient algorithms using Circular Buffers.
-        - Improved maintainability by adopting design patterns for multi-platform support.
+      - Developed embedded voice-recognition software for Hyundai Genesis IVI systems, implementing hybrid (server + on-device) ASR with HTTP/WebSocket audio streaming and multi-threaded IPC across vehicle subsystems.
+      - Optimized memory- and CPU-constrained embedded platforms and applied design patterns to support multiple IVI platforms (6th Gen ccIC, ccIC27).
+      - Delivered to MISRA C/C++ standards with TDD and CI/CD, using C++, Qt/QML, and Yocto/Bitbake in cross-functional teams.
+
+  - role: Internship | Automotive (IVI)
+    time: Jul 2020 - Dec 2020
+    company: Mediazen
+    details: |
+      - Built embedded Qt/QML GUI applications for in-vehicle voice recognition and integrated CAN-based control-unit modules for vehicle communication.
+      - Established Jenkins CI/CD pipelines and led the SVN → Git version-control migration, improving team collaboration and release speed.
 
 certifications:
   title: Certifications
   list:
+  - name: "MDR EN ISO 14971:2019 Risk Management Training Course"
+    start: 2026.04.07
+    organization: SGS
+    credentialid: "183293724 / 203723787"
+    details: |
+      Training course on medical-device risk management under MDR EN ISO 14971:2019.
+
+  - name: Medical Device S/W Life Cycle Process Training Course
+    start: 2026.03.17
+    organization: SGS
+    credentialid: "183303944 / 203723788"
+    details: |
+      Training course on the medical-device software life-cycle process.
+
   - name: Engineer Information Processing
     start: 2024.06.18
-    # end: Lifetime Validity 
     organization: HRDK
     credentialid: 24201071364A
-    # credentialurl: www.hrdkorea.or.kr/
-    credentialname: Engineer Information Processing Certification
     details: |
-      Certified in Engineer Information Processing, demonstrating theoretical knowledge and practical skills in software development.  
-      This certification evaluates expertise in areas such as:
-        - Software Development Processes
-        - Data Structures and Algorithms
-        - Database Management and System Analysis
-        - Computer Architecture and Operating Systems
+      Korean national certification covering software development processes, data structures and algorithms, database management and system analysis, and computer architecture and operating systems.
 
   - name: Linux Master Level 2
     start: 2019.10.11
-    # end: Lifetime Validity
     organization: KAIT
     credentialid: LMS-1903-004618
-    # credentialurl: www.kait.or.kr/
-    credentialname: Linux Master Level 2 Certification
     details: |
-      Certified in Linux Master Level 2, demonstrating practical skills in Linux system management and operation.  
-      This certification evaluates the ability to use Linux commands and related programs for user-level tasks, including installation, configuration, and troubleshooting.  
-      Key topics covered include:
-        - General Linux: Understanding Linux, installation, and basic commands.
-        - Linux Operation & Management: File system commands, shell scripting, process management, software installation, and device configuration.
-        - Linux Utilization: X-Windows usage, internet services setup, and application areas.
+      Korean national certification covering Linux installation and commands, system operation and management (file systems, shell scripting, process and package management), and Linux-based service utilization.
 
-projects:
-  title: Projects
-  intro: >
-    All projects were carried out with the goal of maximizing efficiency in high-performance distributed systems and embedded environments.
-  assignments:
-  - title: Enhanced Log and Response Handling for Errors
-    link:
-    tagline: "Implemented error logging functionality using (C++20, RapidJSON, Template Programming) to improve debugging efficiency in HTTP-based systems."
+cv_sections:
+  - title: Project Experience
+    icon: fa-archive
+    groups:
+      - name: Medical Robotics Projects
+        items:
+          - title: ELS 2.0 — Laparoscopic Surgical Robot Control Platform
+            meta: "EndoQuest Robotics | Jan 2026 - Present | QNX RTOS · C++17 · EtherCAT · RTI Connext DDS · IEC 60601"
+            details: |
+              Real-time embedded control platform for a dual-node (surgeon Console / patient-side Cart) surgical robot, structured as a 4-layer HAL → Core → API → App architecture. My contributions span the hardware-abstraction, IPC, subsystem-lifecycle, safety, motion-control, power, sensing, and quality/infrastructure layers:
 
-  - title: Statistics for PFCP Error Cause Code
-    link:
-    tagline: "Developed error statistics collection and debugging functionality using (PFCP Protocol, Smart Pointers, YANG Model) to enhance network stability."
+              - **Hardware abstraction & fieldbus I/O:** Designed a hardware abstraction layer over EtherCAT I/O and drive nodes using type erasure and policy-based providers so upper layers never depend on concrete vendor device types — hardware changes stay in the HAL and Core/API are unit-testable without hardware. Moved edge detection off the 1 ms EtherCAT cycle thread onto a dedicated worker to protect determinism, and implemented absolute-encoder (BiSS-C) position monitoring with a boot-time range-of-motion self-test.
+              - **Type-safe DDS inter-process communication:** Replaced runtime XML-string DDS binding with compile-time, type-checked endpoint templates, turning a class of runtime misconfiguration crashes into compile errors, with a Python code-generation pipeline for per-endpoint headers and a unified, rate-limited DDS logging framework.
+              - **Subsystem lifecycle & shared status model:** Designed the core subsystem framework — a host/driver lifecycle state machine with a single shared status contract over DDS that replaced nine per-owner implementations — and migrated the drive, power, sensing, and peripheral subsystems onto it; root-caused boot and shutdown-sequencing defects via hardware-in-the-loop reproduction.
+              - **Safety architecture & functional-safety compliance:** Consolidated protective-stop decisions scattered across six subsystems into a single safety-monitor policy table, replaced heartbeat polling with DDS Liveliness QoS for publisher-loss detection, and delivered an energy-delivery interlock chain (EtherCAT sensing → safety monitor → DDS). Implemented the IEC 60601 compliance-test state machine and separated compliance code from clinical builds via CMake presets and a CI lockout gate, under MISRA C++:2023 with static analysis.
+              - **Mobility & motion control:** Built an Ackermann-geometry 4-motor controller with jerk-limited S-curve velocity profiles and configurable braking on a composable, independently testable signal-filter library. Completed the driving-subsystem lifecycle with stop gating, local-vs-remote driving arbitration, and CiA402-based servo/brake control — validated on hardware.
+              - **Battery & power management:** Implemented a power-management module integrating a DC-UPS and a smart battery over EtherCAT PDO/CANopen with state-of-charge telemetry, using a lock-free RT-to-worker snapshot bridge for safe real-time hand-off; root-caused charging defects by decoding the vendor charger protocol.
+              - **Build, test & manufacturing tooling:** Cut CI cost with change-impact-based test selection; built a QEMU/libvirt QNX verification environment that runs the CI-identical test suite locally instead of waiting ~20 minutes per pipeline; built Python/FastAPI developer dashboards and DDS/EtherCAT diagnostic tools. Ported axis calibration to QNX targets and cut target boot-to-ready time from 65 s to 5 s.
 
-  - title: Dual Stack Support for DNS Interface
-    link:
-    tagline: "Added IPv4/IPv6 Dual Stack support using (C++17, Kubernetes, State Machine Design) to improve DNS service compatibility and performance."
+      - name: Telecommunication Projects
+        items:
+          - title: Platform Independent Applicable Framework (PIAF) (5G Core)
+            meta: "Ericsson | Oct 2023 - Dec 2025"
+            details: |
+              - Designed and maintained the Platform Independent Applicable Framework (PIAF), a reusable C++ framework shared across multiple 5G Core deployment platforms, providing a common foundation from application lifecycle management up to the application layer.
+              - Defined platform-independent interfaces and reusable components so SMF applications operate seamlessly across diverse deployment targets without platform-specific rework.
+              - Standardized application lifecycle handling (initialization, runtime, shutdown) behind a single framework, improving code reuse, consistency, and maintainability across teams.
 
-  - title: VR Application for HKMC PGen6, ccIC
-    link:
-    tagline: "Designed hybrid voice recognition software using (HTTP, WebSocket, ALSA, FFmpeg) to enable real-time audio processing for Hyundai Genesis vehicles."
+          - title: 5G Core Session Management Function (SMF)
+            meta: "Ericsson | Oct 2023 - Dec 2025 | Verizon · Global (3GPP)"
+            details: |
+              Core developer on Ericsson's 5G Core SMF product — the control-plane network function that establishes, modifies, and releases PDU sessions; selects and controls the User Plane Function (UPF) over the N4/PFCP interface; and handles UE IP allocation, QoS, DNS-based NF discovery, 4G-5G handover, and roaming. Implemented customer features and supported MRD (Market Requirement Document) deliverables across multiple deployment scenarios (I-SMF, V-SMF, H-SMF, A-SMF):
 
-  - title: Wake-Up Word Voice Recognition for ccIC27
-    link:
-    tagline: "Implemented wake-up word detection ('Hey Genesis') using (Circular Buffer, Multi-thread Programming, ALSA) to optimize resource management in embedded environments."
+              - **Feature delivery & MRD support:** Implemented customer-driven SMF features and delivered on MRD (Market Requirement Document) commitments across the I-SMF / V-SMF / H-SMF / A-SMF deployment variants, using modern C++20 and a template-based architecture for reusability and maintainability.
+              - **Structured error logging & diagnostics:** Replaced legacy SMF logging with a template-based C++20 framework giving granular, structured error tracking for 5G SBI NF HTTP interactions — with optional debug modes, detailed error cause codes, high-performance RapidJSON body encode/decode, and compile-time XML generation of error-code definitions.
+              - **PFCP error-cause statistics (SMF→UPF / N4):** Collected and analyzed PFCP response messages from UPF nodes to produce error-cause statistics for the N4 interface, aggregating data across distributed Pods via IPC, with YANG/YAML configuration handling and smart-pointer-based memory-safe resource management.
+              - **Dual-stack (IPv4/IPv6) DNS NF resolution:** Implemented dual-stack DNS resolution of 5G NF addresses for Kubernetes-based deployments, extending the query logic and state machine to support NAT, CoreDNS, and VPN-GW, aligned with 3GPP standards for 5G Core DNS resolution.
 
-  - title: CCVR Development with Adaptation
-    link:
-    tagline: "Developed prototype features using (FFmpeg, ALSA, WebSocket) for next-generation Hyundai Genesis platforms with advanced media processing capabilities."
+      - name: Automotive (IVI) Projects
+        items:
+          - title: In-Vehicle Voice Recognition for Hyundai Genesis (ccIC / ccIC27)
+            meta: "Mediazen | Jan 2021 - Oct 2023 | LGE"
+            details: |
+              Embedded voice-recognition and audio-guidance software for the AVN (Audio, Video, Navigation) system of Hyundai Genesis vehicles, delivering hybrid (server + on-device) ASR across multiple IVI platform generations (6th Gen ccIC, ccIC27). Contributions span production feature development, next-generation prototyping, and cross-platform adaptation:
 
-  - title: Jenkins CI/CD Infrastructure Construction
-    link:
-    tagline: "Built a unified CI/CD pipeline using (Jenkins CI/CD, Python/Bash Scripting) to automate build and deployment processes across multiple platforms."
+              - **VR application & audio guidance (ccIC):** Developed and maintained voice-recognition and audio-guidance features for the Genesis AVN system, streaming audio to server-based ASR over WebSocket and delivering real-time voice feedback through GDBus multi-threaded IPC; improved performance and reduced resource use via core-module refactoring and applied design patterns to support heterogeneous IVI platforms.
+              - **Wake-up word recognition (ccIC27):** Implemented always-on wake-up word triggers ("Hey Genesis" / "Hey Kia") using a circular-buffer microphone input pipeline over ALSA, optimizing memory footprint and response latency for reliable always-on operation in embedded environments.
+              - **Next-generation prototype (CCVR) & adaptation:** Prototyped and validated advanced VR/audio features for next-generation Genesis platforms, implementing audio buffer compression/resampling with FFmpeg and applying the Bridge pattern to decouple hardware/software interfaces for cross-C++-version portability.
 
-# oss:
-#   title: OSS Contributions
-#   intro: >
-#     Contributed to open-source projects, collaborating with the software community to driv
+          - title: Jenkins CI/CD Infrastructure
+            meta: "Mediazen | Company-wide Integrated Build and Deployment Server Project"
+            details: |
+              - Designed and built a company-wide Jenkins CI/CD infrastructure with declarative pipelines (Jenkinsfile) automating build, test, and deployment across multiple platforms.
+              - Integrated Gerrit code review and Keycloak-based authentication, and automated repetitive build tasks with Python and Bash.
+              - Cut build times ~50% and reduced deployment failures through end-to-end automation and a standardized code-review process.
 
-    toolset:
-      - name: Bash
-        level: 98%
+  - title: Technical Skills
+    icon: fa-wrench
+    details: |
+      - **Programming Languages:** C++ (Expert, including C++11/14/17/20), Python, Rust (Intermediate), Java
+      - **Real-Time & Embedded:** QNX Neutrino RTOS, EtherCAT (KPA MDK, Elmo servo drives, Beckhoff I/O, BiSS-C absolute encoders, CiA402, CANopen), real-time motion control, 1 ms deterministic control loops, lock-free data structures, IPC
+      - **Middleware & Protocols:** RTI Connext DDS (pub/sub, QoS), HTTP, WebSocket, PFCP (5G Core), CAN (Automotive), DNS (IPv4/IPv6 Dual Stack)
+      - **Frameworks & Tools:** Qt / QML (GUI & Embedded), Google Test / Google Mock, Google Benchmark, CMake (Presets), Yocto/Bitbake, Docker, Jenkins CI, Bitbucket Pipelines, Gerrit, Keycloak, FFmpeg, RapidJSON, ALSA, Force Dimension SDK, NanoLog, FastAPI, Bash scripting
+      - **Platforms & Environments:** QNX RTOS (real-time target), QEMU / libvirt (QNX guest verification), Linux (Embedded & Server), Kubernetes cloud platforms, multi-threaded & distributed systems
+      - **Quality & Safety Standards:** IEC 60601 (medical devices), MISRA C/C++ & MISRA C++:2023, Parasoft C++test, clang-tidy, CodeRabbit AI review, secure coding, static analysis
+      - **Configuration & Modeling:** YANG Model, YAML
+      - **Development Methodologies:** Agile/Scrum, TDD, CI/CD
+      - **Design Patterns & Architecture:** Policy-Based Design, Type Erasure, CRTP, Template Method, Observer/Pub-Sub, Strategy, Bridge, State Machine, Filter Chain, for scalable, maintainable, and portable codebases
+      - **Other Skills:** Hardware Abstraction Layer design, Resource Optimization for Embedded Systems, Automated Build & Deployment Pipelines, Code Review & Static Analysis, Performance Tuning, Cross-platform Adaptation
 
-      - name: C
-        level: 87%
+  - title: Professional Development
+    icon: fa-book-open
+    details: |
+      - Deepening safety-critical real-time systems expertise: QNX RTOS, EtherCAT motion control, and medical-device software standards (IEC 60601, MISRA C++:2023).
+      - Advancing modern C++ (17/20): template metaprogramming, policy-based design, and performance optimization for high-performance embedded systems.
+      - Exploring Rust for memory-safe, concurrent system-level programming.
 
-      - name: C++
-        level: 98%
-
-      - name: Java
-        level: 65%
+  - title: Additional Information
+    icon: fa-info-circle
+    details: |
+      - Full-stack embedded ownership — HAL/driver work, vendor-protocol decoding (CANopen, DC-UPS, battery charger), DDS-based IPC, and real-time control.
+      - Hands-on hardware bring-up: target-hardware operation, encoder calibration, hardware-in-the-loop fault reproduction, and bench testing on QNX robots.
+      - Cross-branch integration and peer code review across a medical-device team, resolving merge conflicts to land milestone deliverables.
+      - Structural design expertise (LLD/HLD, sequence and class diagrams) and deep connected-car OS (ccOS) experience with GDBus IPC and automotive CAN.
 
 footer: >
      Online CV by Woosuk Kim.
-# footer: >
-#   Designed with <i class="fas fa-heart"></i> by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Xiaoying Riley</a>

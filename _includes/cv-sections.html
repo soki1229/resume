@@ -1,0 +1,57 @@
+{% assign cv_sections = site.data.data.cv_sections %}
+{% if cv_sections %}
+  {% for section in cv_sections %}
+  <section class="section cv-section">
+
+    <h2 class="section-title">
+      <span class="fa-stack fa-xs">
+        <i class="fas fa-circle fa-stack-2x"></i>
+        <i class="fas {{ section.icon | default: 'fa-file-alt' }} fa-stack-1x fa-inverse"></i>
+      </span>
+      {{ section.title }}
+    </h2>
+
+    {% if section.details %}
+    <div class="details">
+      {{ section.details | markdownify }}
+    </div><!--//details-->
+    {% endif %}
+
+    {% for group in section.groups %}
+      {% if group.name %}
+      <h4 class="company group-title">{{ group.name }}</h4>
+      {% endif %}
+
+      {% for item in group.items %}
+      <div class="item">
+
+        {% if item.title %}
+        <div class="meta">
+
+          <div class="upper-row">
+            <h3 class="job-title">{{ item.title }}</h3>
+            {% if item.time %}
+            <div class="time">{{ item.time }}</div>
+            {% endif %}
+          </div><!--//upper-row-->
+
+          {% if item.meta %}
+          <div class="company">{{ item.meta }}</div>
+          {% endif %}
+
+        </div><!--//meta-->
+        {% endif %}
+
+        {% if item.details %}
+        <div class="details">
+          {{ item.details | markdownify }}
+        </div><!--//details-->
+        {% endif %}
+
+      </div><!--//item-->
+      {% endfor %}
+    {% endfor %}
+
+  </section><!--//section-->
+  {% endfor %}
+{% endif %}
