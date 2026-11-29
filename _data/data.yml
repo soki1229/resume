@@ -178,7 +178,7 @@ cv_sections:
 
               - **Feature delivery & MRD support:** Implemented customer-driven SMF features and delivered on MRD (Market Requirement Document) commitments across the I-SMF / V-SMF / H-SMF / A-SMF deployment variants, using modern C++20 and a template-based architecture for reusability and maintainability.
               - **Structured error logging & diagnostics:** Replaced legacy SMF logging with a template-based C++20 framework giving granular, structured error tracking for 5G SBI NF HTTP interactions — with optional debug modes, detailed error cause codes, high-performance RapidJSON body encode/decode, and compile-time XML generation of error-code definitions.
-              - **PFCP error-cause statistics (SMF→UPF / N4):** Collected and analyzed PFCP response messages from UPF nodes to produce error-cause statistics for the N4 interface, aggregating data across distributed Pods via IPC, with YANG/YAML configuration handling and smart-pointer-based memory-safe resource management.
+              - **PFCP error-cause statistics (SMF–UPF / N4):** Collected and analyzed PFCP response messages from UPF nodes to produce error-cause-code statistics for the N4 interface, aggregating data across distributed Pods via IPC, with YANG/YAML configuration handling and smart-pointer-based memory-safe resource management.
               - **Dual-stack (IPv4/IPv6) DNS NF resolution:** Implemented dual-stack DNS resolution of 5G NF addresses for Kubernetes-based deployments, extending the query logic and state machine to support NAT, CoreDNS, and VPN-GW, aligned with 3GPP standards for 5G Core DNS resolution.
 
       - name: Automotive (IVI) Projects
